@@ -3,39 +3,46 @@
 <head>
     <title>Edit Buku</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body class="bg-light">
-<div class="container mt-5">
+<body>
 
-    <h2 class="mb-4 text-center">Edit Data Buku</h2>
+<nav class="navbar navbar-custom p-3 mb-4">
+    <div class="container">
+        <span class="navbar-brand fw-bold">📚 Sistem Perpustakaan</span>
+    </div>
+</nav>
 
-    <div class="card p-4 shadow-sm">
+<div class="container">
 
-        <form action="" method="POST">
+    <h2 class="page-title mb-4">Edit Buku</h2>
 
+    <div class="card-clean">
+
+        <form>
             <div class="mb-3">
-                <label>Judul Buku</label>
+                <label class="form-label">Judul Buku</label>
                 <input type="text" class="form-control" value="Pemrograman Fundamental">
             </div>
 
             <div class="mb-3">
-                <label>Penulis</label>
+                <label class="form-label">Penulis</label>
                 <input type="text" class="form-control" value="AAAA">
             </div>
 
             <div class="mb-3">
-                <label>Tahun Terbit</label>
+                <label class="form-label">Tahun Terbit</label>
                 <input type="number" class="form-control" value="2015">
             </div>
 
             <div class="mb-3">
-                <label>Kategori</label>
+                <label class="form-label">Kategori</label>
                 <input type="text" class="form-control" value="IT">
             </div>
 
             <div class="mb-3">
-                <label>Jumlah Halaman</label>
+                <label class="form-label">Jumlah Halaman</label>
                 <input type="number" class="form-control" value="100">
             </div>
 
@@ -47,5 +54,6 @@
     </div>
 
 </div>
+
 </body>
 </html>

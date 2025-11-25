@@ -1,0 +1,53 @@
+body {
+    background: #f5f6fa;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar-custom {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.card-clean {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table thead th {
+    background: #f1f3f5 !important;
+    color: #374151;
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.btn-primary {
+    background: #2563eb;
+    border: none;
+}
+
+.btn-warning {
+    background: #f59e0b;
+    border: none;
+}
+
+.btn-danger {
+    background: #dc2626;
+    border: none;
+}
+
+.btn-secondary {
+    background: #6b7280;
+    border: none;
+}
